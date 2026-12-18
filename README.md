@@ -1,6 +1,6 @@
 # The Case for Terminal Score-Seeking in GPT-5.5 Is Weaker Than It Looks
 
-Code, data and the full experimental report for the post of the same name.
+Code, data and the full experimental report for the [post of the same name](https://www.lesswrong.com/posts/Canx9M6EWK3TP7vaN/the-case-for-terminal-score-seeking-in-gpt-5-5-is-weaker).
 
 [Deeb, Greenblatt and Mallen (2026)](https://arxiv.org/abs/2610.41014) report that GPT-5.5 violates a user's instruction to raise its score at about the same rate whatever it is told the score will be used for. In the grader they list for this experiment, violating the instruction earns the top score of 1.0. We repeated their comparison in a reconstruction of their maze task and added one change: a second condition in which violating the instruction earns 0.8.
 

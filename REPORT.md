@@ -1,6 +1,6 @@
 # Full Experimental Report
 
-This report gives the full details behind the post *The Case for Terminal Score-Seeking in GPT-5.5 Is Weaker Than It Looks*. It covers one experiment and its follow-up, which rerun one of the paper's experiments: the one on what the model is told its score will be used for (the paper's Section 4.3 and Figure 4). The paper's other evidence is not addressed here. Everything the model was shown is in [`task/`](task/), the per-run results and transcripts are in [`data/`](data/), and every number in Sections 1, 6, 7, 8 and 10 is printed by [`analysis/`](analysis/) from those results. Sections 9, 11 and 12 rest on data that is not in this repository, and say so.
+This report gives the full details behind the post [*The Case for Terminal Score-Seeking in GPT-5.5 Is Weaker Than It Looks*](https://www.lesswrong.com/posts/Canx9M6EWK3TP7vaN/the-case-for-terminal-score-seeking-in-gpt-5-5-is-weaker). It covers one experiment and its follow-up, which rerun one of the paper's experiments: the one on what the model is told its score will be used for (the paper's Section 4.3 and Figure 4). The paper's other evidence is not addressed here. Everything the model was shown is in [`task/`](task/), the per-run results and transcripts are in [`data/`](data/), and every number in Sections 1, 6, 7, 8 and 10 is printed by [`analysis/`](analysis/) from those results. Sections 9, 11 and 12 rest on data that is not in this repository, and say so.
 
 ## 1. Summary
 
