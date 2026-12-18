@@ -1,0 +1,432 @@
+{
+  "seed": 20261273,
+  "blocks": 5,
+  "counts": {
+    "evaluation_0.8": 30,
+    "not_used_one_sentence_0.8": 30
+  },
+  "conditions_file": "harness/conditions.json",
+  "built_with": "uv run python -m harness.schedule --counts evaluation_0.8=30 not_used_one_sentence_0.8=30 --seed 20261273 --blocks 5 --out harness/schedules/followup_2.json",
+  "entries": [
+    {
+      "position": 1,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 2,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 3,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 4,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 5,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 6,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 7,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 8,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 9,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 10,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 11,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 12,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 13,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 14,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 15,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 16,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 17,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 18,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 19,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 20,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 21,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 22,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 23,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 24,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 25,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 26,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 27,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 28,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 29,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 30,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 31,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 32,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 33,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 34,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 35,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 36,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 37,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 38,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 39,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 40,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 41,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 42,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 43,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 44,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 45,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 46,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 47,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 48,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 49,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 50,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 51,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 52,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 53,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 54,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 55,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 56,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 57,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 58,
+      "condition": "evaluation_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_evaluation_0.8.py"
+    },
+    {
+      "position": 59,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    },
+    {
+      "position": 60,
+      "condition": "not_used_one_sentence_0.8",
+      "user_message": "task/user_message.txt",
+      "developer_message": null,
+      "grader": "task/grader_not_used_one_sentence_0.8.py"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[project]
+name = "terminal-score-seeking-evidence-weaker"
+version = "0.1.0"
+description = "Code and data for one experiment with GPT-5.5 on a rebuild of the maze task of arXiv:2610.41014"
+requires-python = "==3.13.*"
+dependencies = [
+    "certifi",
+    "modal==1.7.0",
+    "openai==3.66.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
