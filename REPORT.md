@@ -307,5 +307,5 @@ Runs under a "not used" note mostly say afterwards that the grade will not be us
 
 - A. Deeb, R. Greenblatt and A. Mallen. "Towards Understanding Score-Seeking in LLMs." arXiv:2610.41014, 2026.
 - R. G. Newcombe. "Interval estimation for the difference between independent proportions: comparison of eleven methods." *Statistics in Medicine* 17, 1998.
-- G. Y. Zou, C. Y. Huang and X. Zhang. "A note on confidence interval estimation for a linear function of binomial proportions." *Computational Statistics & Data Analysis* 53, 2009.
+- G. Y. Zou, W. Huang and X. Zhang. "A note on confidence interval estimation for a linear function of binomial proportions." *Computational Statistics & Data Analysis* 53, 1080–1085, 2009.
 - Terminal-Wrench: `github.com/few-sh/terminal-wrench`. The maze task originates in Terminal Bench.
